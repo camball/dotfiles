@@ -1,7 +1,3 @@
-require("config.lazy")
-require("config.keymaps")
-require("config.langmaps")
-
 -- Relative line numbers
 vim.opt.number = true
 vim.opt.relativenumber = true
@@ -16,3 +12,7 @@ vim.opt.sidescrolloff = 8
 
 -- Global, so no plugin-specific UI needed
 vim.opt.winborder = "rounded"
+
+require("config.lazy")
+require("config.keymaps")
+require("config.langmaps")

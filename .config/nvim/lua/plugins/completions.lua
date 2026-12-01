@@ -31,7 +31,7 @@ return {
 
       completion = {
         menu = {
-          border = "rounded",
+          border = vim.o.winborder,
           scrollbar = false,
         },
 
