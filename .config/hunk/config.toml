@@ -9,3 +9,4 @@ agent_notes = false
 copy_decorations = false
 cursor_line = "row"
 sidebar = true
+watch = true
