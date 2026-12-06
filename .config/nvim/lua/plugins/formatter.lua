@@ -11,6 +11,7 @@ return {
       typescript = { "oxfmt" },
       typescriptreact = { "oxfmt" },
       json = { "oxfmt" },
+      yaml = { "oxfmt" },
       css = { "oxfmt" },
       html = { "oxfmt" },
 
