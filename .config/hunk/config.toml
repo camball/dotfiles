@@ -10,3 +10,4 @@ copy_decorations = false
 cursor_line = "row"
 sidebar = true
 watch = true
+prompt_save_view_preferences = false
