@@ -40,3 +40,6 @@ notify-on-command-finish-after = 4s
 
 # Splits
 unfocused-split-opacity = 0.8
+
+# tmux leader fix: Override Option + Space sending nbsp
+keybind = alt+space=text:\x1b\x20
