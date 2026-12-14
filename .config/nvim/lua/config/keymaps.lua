@@ -20,3 +20,6 @@ vim.keymap.set("i", "<M-f>", "<S-Right>")
 -- Insert-mode line navigation like in macOS (Cmd + left/right for navigating to beginning/end of line)
 vim.keymap.set("i", "<C-a>", "<Home>")
 vim.keymap.set("i", "<C-e>", "<End>")
+
+-- Insert-mode delete previous word, like in macOS (Option + backspace)
+vim.keymap.set("i", "<M-BS>", "<C-w>")

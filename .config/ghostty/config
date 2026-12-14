@@ -41,5 +41,5 @@ notify-on-command-finish-after = 4s
 # Splits
 unfocused-split-opacity = 0.8
 
-# tmux leader fix: Override Option + Space sending nbsp
-keybind = alt+space=text:\x1b\x20
+# Fix for `Cmd + Left` to work in nvim while tmux has <C-a> prefix
+keybind = super+left=csi:H
