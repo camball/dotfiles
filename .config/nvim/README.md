@@ -1,8 +1,6 @@
-# README
-
 <h1 align="center">
 
-<img src="./neovim-logo-960px.png" alt="neovim-logo" width="150" />
+<img src="./neovim-logo-960px.png" alt="neovim-logo" width="130" />
 
 Neovim Config
 
